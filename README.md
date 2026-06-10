@@ -19,11 +19,11 @@ Desarrollo del clásico juego de mesa Conecta 4, construido para dominar el cicl
 
 1. Clona este repositorio:
 ```bash
-git clone URL_DE_TU_REPOSITORIO
+git clone https://github.com/JuanAG1003/Conecta-4---Juego-Interactivo
 ```
 2. Navega a la carpeta del proyecto:
 ```bash
-cd conecta-4
+cd Conecta-4---Juego-Interactivo
 ```
 3. Instala las dependencias:
 ```bash
